@@ -1,0 +1,35 @@
+{
+  "file_name": "FR001400QV82_AVMAFC_30Jun2028.txt",
+  "summary": {
+    "isin": "FR001400QV82",
+    "issuer": "ABC",
+    "instrument_code": "AVMAFC",
+    "maturity_date": "30 Jun 2028",
+    "coupon": null,
+    "notional_amounts": []
+  },
+  "raw": {
+    "isins": [
+      "FR001400QV82"
+    ],
+    "orgs": [
+      "ABC",
+      "EVG",
+      "Estr"
+    ],
+    "dates": [
+      "06/30/28",
+      "30 Jun 2028",
+      "Quarterly"
+    ],
+    "amounts": [],
+    "codes_like_ticker": [],
+    "percentages": [],
+    "filename_code": [
+      "AVMAFC"
+    ],
+    "filename_maturity": [
+      "30 Jun 2028"
+    ]
+  }
+}

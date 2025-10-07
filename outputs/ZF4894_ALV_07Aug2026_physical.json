@@ -1,0 +1,33 @@
+{
+  "file_name": "ZF4894_ALV_07Aug2026_physical.docx",
+  "summary": {
+    "isin": null,
+    "issuer": "ALV",
+    "instrument_code": "ALV",
+    "maturity_date": "7 Aug 2026",
+    "coupon": null,
+    "notional_amounts": []
+  },
+  "raw": {
+    "isins": [],
+    "orgs": [
+      "ALV",
+      "Barrier"
+    ],
+    "dates": [
+      "07 August 2026",
+      "7 Aug 2026"
+    ],
+    "amounts": [],
+    "codes_like_ticker": [
+      "ZF4894"
+    ],
+    "percentages": [],
+    "filename_code": [
+      "ALV"
+    ],
+    "filename_maturity": [
+      "7 Aug 2026"
+    ]
+  }
+}

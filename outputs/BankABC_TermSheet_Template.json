@@ -1,0 +1,55 @@
+{
+  "file_name": "BankABC_TermSheet_Template.pdf",
+  "summary": {
+    "isin": null,
+    "issuer": "Surya Power Magic Private Limited",
+    "instrument_code": null,
+    "maturity_date": null,
+    "coupon": null,
+    "notional_amounts": [
+      "INR 10,000",
+      "INR 400,000"
+    ]
+  },
+  "raw": {
+    "isins": [],
+    "orgs": [
+      "Surya Power Magic Private Limited",
+      "Infuse Capital",
+      "CIIE Initiatives",
+      "Preference",
+      "Board",
+      "xiv",
+      "Equity Shares",
+      "• Periodically",
+      "Non-Compete",
+      "Erection/Construction All Risks",
+      "Property All Risks"
+    ],
+    "dates": [
+      "2014",
+      "30 days",
+      "60 days",
+      "60 months",
+      "annual",
+      "monthly",
+      "45 days",
+      "each fiscal year",
+      "5 years",
+      "the expiry of 5 years",
+      "every year",
+      "six) months",
+      "at least 5 years",
+      "12 months",
+      "3) months"
+    ],
+    "amounts": [
+      "INR 10,000",
+      "INR 400,000"
+    ],
+    "codes_like_ticker": [],
+    "percentages": [],
+    "filename_code": [],
+    "filename_maturity": []
+  }
+}
